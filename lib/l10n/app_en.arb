@@ -1,0 +1,30 @@
+{
+  "@@locale": "en",
+
+  "saveAction": "Save",
+
+  "home_testTask": "Test task",
+
+  "avatars_title": "All avatars",
+  "avatars_noContentTitle": "Nothing was found using these filters",
+  "avatars_clearFilters": "Clear filters",
+
+  "gender_title": "Gender",
+  "gender_men": "Men",
+  "gender_women": "Women",
+  "gender_male": "Male",
+  "gender_female": "Female",
+
+  "age_title": "Age",
+  "age_young": "Young adults",
+  "age_adults": "Adults",
+  "age_middleAge": "Middle-aged adults",
+  "age_older": "Older adults",
+
+  "pose_title": "Pose",
+  "pose_standing": "Standing",
+  "pose_sitting": "Sitting",
+  "pose_selfie": "Selfie",
+  "pose_carSelfie": "Car selfie",
+  "pose_walking": "Walking"
+}

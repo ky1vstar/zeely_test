@@ -1,0 +1,8 @@
+include: package:lint/strict.yaml
+
+linter:
+  rules:
+    require_trailing_commas: true
+
+formatter:
+  page_width: 120
